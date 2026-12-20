@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-gray-50">
       {/* Blue header */}
-      <div className="bg-[#078855] pt-16 pb-8 flex flex-col items-center text-white">
+      <div className="bg-[#08B286] pt-16 pb-8 flex flex-col items-center text-white">
         <div className="w-28 h-28 rounded-full overflow-hidden ring-4 ring-white/40">
           <Image
             src={profile.photoUrl}
