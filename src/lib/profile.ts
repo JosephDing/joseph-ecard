@@ -13,6 +13,6 @@ export const profile = {
     postalCode: "",
     country: "United States",
   },
-  summary: "Sales Engineer at Yealink with hands-on experience in field deployment and technical support. I help end users and system integrators design video conferencing and Pro AV solutions, including Microsoft Teams Rooms and Zoom Rooms, through practical recommendations, product demos, technical training, and partner enablement.",
+  summary: "Sales Engineer at Yealink focused on solution design and technical consultation. I help end users and system integrators plan video conferencing and Pro AV solutions, including Microsoft Teams Rooms and Zoom Rooms, through practical recommendations, product demos, technical training, and partner enablement.",
   photoUrl: "/joseph.jpg",
 };
