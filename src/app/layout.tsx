@@ -13,10 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Joseph Ding - CenoBots",
-  description: "Tech Sales & FAE | CenoBots Inc",
+  title: "Joseph Ding - Yealink",
+  description: "Sales Engineer | Yealink",
   icons: {
-    icon: "/cenobots.png", // or your logo file name
+    icon: "/icon.png",
   },
 };
 

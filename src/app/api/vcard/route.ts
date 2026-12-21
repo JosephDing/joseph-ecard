@@ -16,7 +16,7 @@ export async function GET() {
     `EMAIL;TYPE=INTERNET:${p.email}`,
     `URL:${p.website}`,
     `ADR;TYPE=WORK:;;${a.street};${a.city};${a.region};${a.postalCode};${a.country}`,
-    `NOTE:${p.summary}`,
+    "NOTE:" + p.summary.replace(/\\/g, "\\\\").replace(/\r\n|\r|\n/g, "\\n").replace(/;/g, "\\;").replace(/,/g, "\\,"),
     "END:VCARD",
   ].join("\r\n");
 

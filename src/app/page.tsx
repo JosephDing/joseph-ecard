@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-gray-50">
       {/* Blue header */}
-      <div className="bg-blue-500 pt-16 pb-8 flex flex-col items-center text-white">
+      <div className="bg-[#08B286] pt-16 pb-8 flex flex-col items-center text-white">
         <div className="w-28 h-28 rounded-full overflow-hidden ring-4 ring-white/40">
           <Image
             src={profile.photoUrl}
@@ -40,7 +40,7 @@ export default function Home() {
           <Field label="Website" value={profile.website} href={profile.website} />
           <Field
             label="Location"
-            value={`${profile.address.street}, ${profile.address.city}, ${profile.address.region}, ${profile.address.postalCode}, ${profile.address.country}`}
+            value={`${profile.address.city}, ${profile.address.region}`}
           />
         </Section>
 
